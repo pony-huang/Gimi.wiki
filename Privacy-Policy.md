@@ -1,8 +1,8 @@
 <div align="center">
 
-# Gimi Privacy Policy
+# Gimi Privacy Policy / 隐私政策
 
-**Effective date: November 7**
+**Effective date: November 7, 2026 · 生效日期：2026 年 11 月 7 日**
 
 </div>
 
